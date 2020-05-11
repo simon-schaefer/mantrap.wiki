@@ -1,0 +1,3 @@
+Welcome to the mantrap wiki!
+
+$$\sqrt{x} = x * b$$ 
